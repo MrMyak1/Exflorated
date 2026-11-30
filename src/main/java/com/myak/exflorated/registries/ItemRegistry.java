@@ -18,15 +18,6 @@ public class ItemRegistry {
     public static final DeferredItem<Item> SHALLOT = ITEMS.register("shallot",
             () -> new ItemNameBlockItem(BlockRegistry.SHALLOT_CROP.get(), new Item.Properties()));
 
-    public static final DeferredItem<Item> ZUCCHINI = ITEMS.register("zucchini",
-            () -> new Item(new Item.Properties().food(Foods.POTATO)));
-
-    public static final DeferredItem<Item> CANTALOUPE = ITEMS.register("cantaloupe",
-            () -> new Item(new Item.Properties())); // Unused
-
-    public static final DeferredItem<Item> TRANSWHEAT = ITEMS.register("transwheat",
-            () -> new Item(new Item.Properties())); // Unused
-
 
 
     public static final DeferredItem<Item> PURIFYING_OIL = ITEMS.register("purifying_oil",
@@ -44,4 +35,9 @@ public class ItemRegistry {
     //public static final DeferredItem<Item> CITRON_SIGN = ITEMS.register("citron_sign",
     //        () -> new SignItem(new Item.Properties(), BlockRegistry.CITRON_SIGN.get(), BlockRegistry.CITRON_WALL_SIGN.get()));
 
+    public static final DeferredItem<Item> VULTURE_SCRAP = ITEMS.register("vulture_scrap",
+            () -> new Item(new Item.Properties()));
+
+    public static final DeferredItem<Item> VULTURE_INGOT = ITEMS.register("vulture_ingot",
+            () -> new Item(new Item.Properties()));
 }

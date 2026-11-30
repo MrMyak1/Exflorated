@@ -50,6 +50,10 @@ public class ModBlockLootSubProvider extends BlockLootSubProvider {
         dropSelf(BlockRegistry.CITRON_BUTTON.get());
         dropSelf(BlockRegistry.SHRINE_MECHANISM.get());
         dropSelf(BlockRegistry.CITRON_SIGN.get());
+        dropWhenSilkTouch(BlockRegistry.BUTCHERS_VEIN.get());
+        dropWhenSilkTouch(BlockRegistry.BUTCHERS_STEM.get());
+        dropSelf(BlockRegistry.RED_DEBRIS.get());
+
 
         LootItemCondition.Builder lootItemConditionBuilder = LootItemBlockStatePropertyCondition.hasBlockStateProperties(BlockRegistry.SHALLOT_CROP.get())
                 .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(ShallotCropBlock.AGE, 4));

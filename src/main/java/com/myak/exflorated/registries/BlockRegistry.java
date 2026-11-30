@@ -64,6 +64,7 @@ public class BlockRegistry {
 
     public static final DeferredBlock<GlowLichenBlock> BUTCHERS_VEIN = registerBlock("butchers_vein", ()-> new GlowLichenBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GLOW_LICHEN)));
     public static final DeferredBlock<ButchersStemBlock> BUTCHERS_STEM = registerBlock("butchers_stem", ()-> new ButchersStemBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS)));
+    public static final DeferredBlock<Block> RED_DEBRIS = registerBlock("red_debris",()-> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.ANCIENT_DEBRIS)));
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
         DeferredBlock<T> toReturn = BLOCKS.register(name, block);

@@ -123,5 +123,33 @@ public class ModRecipeProvider extends RecipeProvider {
                 .define('B', Items.WHEAT)
                 .unlockedBy("has_ooze", has(ItemRegistry.BOTTLE_OF_STRANGE_OOZE))
                 .save(output, ResourceLocation.fromNamespaceAndPath("exflorated", "bread").toString() + "_from_ooze");
+        ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, Items.CAKE, 1)
+                .pattern(" A ")
+                .pattern("BCD")
+                .pattern(" A ")
+                .define('A', Items.WHEAT)
+                .define('B', Items.EGG)
+                .define('C', ItemRegistry.BOTTLE_OF_STRANGE_OOZE)
+                .define('D', Items.SUGAR)
+
+                .unlockedBy("has_ooze", has(ItemRegistry.BOTTLE_OF_STRANGE_OOZE))
+                .save(output, ResourceLocation.fromNamespaceAndPath("exflorated", "cake").toString() + "_from_ooze");
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, Items.PUMPKIN_PIE, 4)
+                .requires(Items.PUMPKIN)
+                .requires(Items.SUGAR)
+                .requires(Items.EGG)
+                .requires(ItemRegistry.BOTTLE_OF_STRANGE_OOZE)
+                .unlockedBy("has_ooze", has(ItemRegistry.BOTTLE_OF_STRANGE_OOZE))
+                .save(output, ResourceLocation.fromNamespaceAndPath("exflorated", "pumpkin_pie").toString() + "_from_ooze");
+        ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, Items.CAKE, 1)
+                .pattern("BAB")
+                .pattern("ACA")
+                .pattern("BAB")
+                .define('A', Items.GOLDEN_APPLE)
+                .define('B', Items.GOLD_BLOCK)
+                .define('C', ItemRegistry.BOTTLE_OF_STRANGE_OOZE)
+
+                .unlockedBy("has_ooze", has(ItemRegistry.BOTTLE_OF_STRANGE_OOZE))
+                .save(output, ResourceLocation.fromNamespaceAndPath("exflorated", "cake").toString() + "_from_ooze");
     }
 }
