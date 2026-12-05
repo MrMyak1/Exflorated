@@ -1,0 +1,13 @@
+{
+  "type": "exflorated:sniffer_loot_modifier",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "minecraft:gameplay/sniffer_digging"
+    }
+  ],
+  "item": [
+    "exflorated:shallot",
+    "exflorated:citron_sapling"
+  ]
+}

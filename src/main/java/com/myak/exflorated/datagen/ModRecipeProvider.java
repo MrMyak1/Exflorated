@@ -141,7 +141,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .requires(ItemRegistry.BOTTLE_OF_STRANGE_OOZE)
                 .unlockedBy("has_ooze", has(ItemRegistry.BOTTLE_OF_STRANGE_OOZE))
                 .save(output, ResourceLocation.fromNamespaceAndPath("exflorated", "pumpkin_pie").toString() + "_from_ooze");
-        ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, Items.CAKE, 1)
+        ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, Items.ENCHANTED_GOLDEN_APPLE, 1)
                 .pattern("BAB")
                 .pattern("ACA")
                 .pattern("BAB")
@@ -150,6 +150,6 @@ public class ModRecipeProvider extends RecipeProvider {
                 .define('C', ItemRegistry.BOTTLE_OF_STRANGE_OOZE)
 
                 .unlockedBy("has_ooze", has(ItemRegistry.BOTTLE_OF_STRANGE_OOZE))
-                .save(output, ResourceLocation.fromNamespaceAndPath("exflorated", "cake").toString() + "_from_ooze");
+                .save(output, ResourceLocation.fromNamespaceAndPath("exflorated", "enchanted_golden_apple").toString() + "_from_ooze");
     }
 }

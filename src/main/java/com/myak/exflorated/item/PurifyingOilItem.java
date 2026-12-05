@@ -1,7 +1,5 @@
 package com.myak.exflorated.item;
 
-import com.myak.exflorated.datamaps.ModDatamaps;
-import com.myak.exflorated.datamaps.PurifyingOilCleansingMap;
 import com.myak.exflorated.registries.BlockRegistry;
 import net.minecraft.core.Holder;
 import net.minecraft.core.particles.ParticleTypes;
